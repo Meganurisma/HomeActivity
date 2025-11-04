@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">HomeActivity</string>
+    <string-array name="nama_array_kota">
+        <item>Yogyakarta</item>
+        <item>Jakarta</item>
+        <item>Surabaya</item>
+        <item>Bandung</item>
+    </string-array>
+</resources>
